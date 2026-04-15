@@ -1,0 +1,23 @@
+GV-ComputerScience-Website
+│
+├── index.html
+├── about.html
+├── courses.html
+├── contact.html
+│
+├── css
+│   └── style.css
+│
+├── js
+│   └── script.js
+│
+├── images
+│   ├── gv-logo.png
+│   ├── computer-lab.jpg
+│   ├── programming.jpg
+│   └── students.jpg
+│
+└── assets
+    └── icons
+        ├── menu.png
+        └── mail.png
